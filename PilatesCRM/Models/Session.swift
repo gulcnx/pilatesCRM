@@ -11,10 +11,10 @@ import SwiftData
 @Model
 final class Session {
     var date: Date
-    var type: String // "Reformer" veya "Mat"
+    var type: String
     var notes: String
     
-    var client: Client? // Hangi danışana ait olduğu
+    var client: Client?
     
     init(date: Date = Date(), type: String = "Reformer", notes: String = "") {
         self.date = date

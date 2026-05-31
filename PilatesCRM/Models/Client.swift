@@ -12,12 +12,11 @@ import SwiftData
 final class Client {
     var name: String
     var phone: String
-    var membershipType: String // "10'lu Mat", "20'li Reformer" vb.
-    var totalSessions: Int     // Toplam paket hakkı
-    var usedSessions: Int      // Kullanılan ders sayısı
+    var membershipType: String
+    var totalSessions: Int
+    var usedSessions: Int
     var enrollmentDate: Date
     
-    // İlişkiler (Relationship): Bir danışan silindiğinde tüm seansları ve ölçümleri de (cascade) silinsin.
     @Relationship(deleteRule: .cascade, inverse: \Session.client)
     var sessions: [Session]? = []
     

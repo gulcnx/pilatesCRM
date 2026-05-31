@@ -57,7 +57,6 @@ struct AddClientView: View {
                 }
             }
         }
-        // Bu ekranın da global temaya uyması için
         .preferredColorScheme(.dark)
         .tint(Color("BrandPink"))
     }
